@@ -1,0 +1,6 @@
+#Azurirana konfiguracija
+#Sat Mar 07 16:51:30 CET 2026
+lozinka=
+port=9000
+korisnik=root
+url=jdbc\:mysql\://localhost\:3306/SEMINARSKIPS
